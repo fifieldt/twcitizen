@@ -215,7 +215,7 @@ publishDir = "docs"
       description = "Foreign Residents"
       icon = "icon-people"
       from = 0
-      to = 864277
+      to = 1046327
       interval = 500
       speed = 5000
 
