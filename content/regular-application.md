@@ -8,13 +8,9 @@ Application for citizenship is submitted at your local Household Registration Of
 You will first need to meet the residence requirement, prove your language ability,
 clean criminal record and proof of funds. With this you will be able to initiate
 the citizenship application process and if successful will be issued a 
-*Certificate of R.O.C. Naturalization Candidature*.
+*Certificate of Naturalization*. 
 
-You then have one year to renounce your original citizenship and provide certified and
- formal proof of this (or certified and formal proof it is impossible) to the
- Household Registration Office.
-
-Once approved, you will receive a *Certificate of Naturalisation*. You are Taiwanese at
+You are Taiwanese at
  this point, but do not yet have residency rights or 'citizen' status.
  You will first apply for a Taiwan Area Residence Certificate (TARC) that functions similar
  to an ARC and then live in Taiwan for an additional:
@@ -22,10 +18,13 @@ Once approved, you will receive a *Certificate of Naturalisation*. You are Taiwa
 * two years, for more than 270 days a year
 * five years, for more than 183 days a year
 
-After this time is completed, you may apply for Household Registration, claim your ID card
-and full 'citizen' status.
+You have one year from when your *Certificate of Naturalization* was issued
+to renounce your original citizenship and provide certified and formal proof of this (or certified and formal proof it is impossible) to the Household Registration Office.
 
-## Residence Requirement
+After your 1-5 years residence on TARC is completed
+you may apply for Household Registration, claim your ID card and full ‘citizen’ status.
+
+# Residence Requirement
 In general, you must be resident in Taiwan for more than 183 days a year for at least 
  five continuous years, or three if you are married to a Taiwanese citizen.
  You do not need to hold permanent residence (APRC), but this does waive certain
