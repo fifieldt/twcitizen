@@ -1,7 +1,7 @@
 # Page settings
 baseurl = "localhost:1313"
 title = "Elate theme"
-languageCode = "en-us"
+locale = "en-us"
 theme = "hugo-elate-theme"
 
 [params]

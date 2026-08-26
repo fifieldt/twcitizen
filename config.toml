@@ -1,6 +1,6 @@
 # Page settings
 baseURL = "https://citizenship.tw/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Taiwanese Citizenship"
 theme = "hugo-elate-theme"
 publishDir = "docs"
@@ -12,7 +12,7 @@ publishDir = "docs"
   # Meta
   author = "Tom Fifield"
   description = "How to apply for Taiwanese Citizenship."
-  email = "team@visafinder.tw"
+  email = "team@citizenship.tw"
 
   # Google Maps Javascript API Key (if not set will default to not passing a key)
   googleMapsApiKey = ""
