@@ -1,6 +1,6 @@
 +++
 title = "High-Level Professional"
-description = "If you have spent two-to-five years in a row living legally in Taiwan, and have studied a bit of Chinese, you can apply for Taiwanese citizenship. You may become a full citizen immediately after application, without renouncing your existing citizenships."
+description = "If you have spent two-to-five years in a row living legally in Taiwan, and have studied a bit of Chinese, you can apply for Taiwanese citizenship. You may become a full citizen immediately after approval, without renouncing your existing citizenships."
 +++
 
 ## Process Overview
@@ -13,7 +13,7 @@ It is, of course, much more difficult in practice.
 
 The official instructions are [available in English](https://www.ris.gov.tw/app/en/763).
 
-## Recommendation Lettter 
+## Recommendation Letter 
 The key difference when compared with preparing a regular application is the Letter of Recommendation
 for Naturalisation of High-Level Professionals (歸化國籍之高級專業人才推薦書).
 The first step to take is to start gathering documents from across your whole career to support
@@ -68,11 +68,11 @@ You may apply at the National Immigration Agency for a "Certificate of Residence
 You must prove a basic level of Chinese language ability in order to qualify for naturalization.
 You have two options: take a test, or study a certain number of hours in a recognised school.
 
-The test can be of multiple choice written form in Mandarin or in oral form in Mandardin, Taiwanese, Hakka
+The test can be of multiple choice written form in Mandarin or in oral form in Mandarin, Taiwanese, Hakka
  or an indigenous language. Either option is 20 questions, selected at random from a pre-defined pool of around 200.
 You must score:
 * 70% for a standard application
-* 60% if your spouse is Taiwanese, have resideded in Taiwan for more than 10 years, or were born here and one of your parents is Taiwanese
+* 60% if your spouse is Taiwanese, have resided in Taiwan for more than 10 years, or were born here and one of your parents is Taiwanese
 * 50% if you are aged 65 years or older
 
 Information about the test, including the bank of potential questions, is found on the
@@ -87,7 +87,7 @@ The alternative is to study a certain number of hours in a government recognised
 If you already have Permanent Residence (APRC) in Taiwan, you are exempt from proving your personal
  finances. For everyone else, you must gather documents such as tax records, pay slips and bank
  statements that show you have one of:
-* A salary above twice the minimum wage (i.e. >NT$57,180 as of 2025)
+* A salary above twice the minimum wage (i.e. >NT$59,000 as of 2026)
 * Property or funds worth more than NT$5 million
 * A Taiwan-recognised professional/technical skill certificate or license
 * Proof you are employed in the high-tech industry

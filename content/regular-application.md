@@ -43,11 +43,11 @@ You may apply at the National Immigration Agency for a "Certificate of Residence
 You must prove a basic level of Chinese language ability in order to qualify for naturalization.
 You have two options: take a test, or study a certain number of hours in a recognised school.
 
-The test can be of multiple choice written form in Mandarin or in oral form in Mandardin, Taiwanese, Hakka
+The test can be of multiple choice written form in Mandarin or in oral form in Mandarin, Taiwanese, Hakka
  or an indigenous language. Either option is 20 questions, selected at random from a pre-defined pool of around 200.
 You must score:
 * 70% for a standard application
-* 60% if your spouse is Taiwanese, have resideded in Taiwan for more than 10 years, or were born here and one of your parents is Taiwanese
+* 60% if your spouse is Taiwanese, have resided in Taiwan for more than 10 years, or were born here and one of your parents is Taiwanese
 * 50% if you are aged 65 years or older
 
 Information about the test, including the bank of potential questions, is found on the
@@ -65,7 +65,7 @@ The alternative is to study a certain number of hours in a government recognised
 If you already have Permanent Residence (APRC) in Taiwan, you are exempt from proving your personal
  finances. For everyone else, you must gather documents such as tax records, pay slips and bank
  statements that show you have one of:
-* A salary above twice the minimum wage (i.e. >NT$57,180 as of 2025)
+* A salary above twice the minimum wage (i.e. >NT$59,000 as of 2026)
 * Property or funds worth more than NT$5 million
 * A Taiwan-recognised professional/technical skill certificate or license
 * Proof you are employed in the high-tech industry
@@ -105,7 +105,7 @@ A specific form is required to be  filled out and covers up to five examinations
 ## Notes on Renunciation
 For most people, the requirement to renounce their existing citizenship is a big challenge.
 Aside from the mere loss of nationality, renunciation is an uncommon process.
-It can be difficult to find out how to do it, require high fees, or get 'stuck' in bureacratic limbo.
+It can be difficult to find out how to do it, require high fees, or get 'stuck' in bureaucratic limbo.
 There are, however, a few countries whose citizens have an easier time:
 
 * Japan - you are not required to renounce your citizenship, and can obtain a "Certificate of Not Approving the Renunciation of Citizenship"(国籍喪失届け不受理証明書) from the Legal Affairs Bureau where your 'koseki' is held (日本の本籍地の戸籍窓口). This certificate must be translated into Chinese, certified by the closest Taiwan diplomatic mission in Japan (i.e. TECRO), and certified by BOCA in Taiwan.
