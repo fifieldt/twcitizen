@@ -80,11 +80,8 @@ Information about the test, including the bank of potential questions, is found 
 
 
 The alternative is to study a certain number of hours in a government recognised school and present a certificate
- to validate your attendance. You need:
-* 200 hours for a standard application
-* 100 hours if you were adopted by a Taiwanese citizen, were born in Taiwan, are the guardian of a Taiwanese national, or have spent more than 10 years in Taiwan
-* 72 hours if you have a Taiwanese parent, married a Taiwanese national(including if you are divorced or your spouse died), have Taiwanese children or are aged 65 years or older
-
+ to validate your attendance. You need 100 hours for a high-level professional application, which
+ can be reduced to 72 hours if you are aged 65 years or older.
 
 ## Proof of Funds or Ability
 If you already have Permanent Residence (APRC) in Taiwan, you are exempt from proving your personal
