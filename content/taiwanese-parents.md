@@ -72,7 +72,7 @@ As of January 1, 2024, if you meet either of the following conditions you can si
 enter Taiwan on your NWOHR Passport and become a full citizen.
 
 1. If you were born in Taiwan to Taiwanese parents with Household Registration but didn't get registered before you left the country
-2. If you were born overseas and at least one of your parents has Household Registration (at the time of your birth).
+2. If you were born overseas and at least one of your parents has Household Registration.
 
 You only need to hold a Taiwan Area Residence Certificate (TARC) temporarily, and be in Taiwan while your
  application is processed. Visit NIA to apply for your TARC then take it to your Household Registration Office for immediate

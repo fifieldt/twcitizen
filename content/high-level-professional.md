@@ -13,7 +13,7 @@ It is, of course, much more difficult in practice.
 
 The official instructions are [available in English](https://www.ris.gov.tw/app/en/763).
 
-## Recommendation Letter 
+## Recommendation Letter
 The key difference when compared with preparing a regular application is the Letter of Recommendation
 for Naturalisation of High-Level Professionals (歸化國籍之高級專業人才推薦書).
 The first step to take is to start gathering documents from across your whole career to support
