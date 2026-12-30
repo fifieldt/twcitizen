@@ -79,7 +79,7 @@ Information about the test, including the bank of potential questions, is found 
  [Department of Household Registration website](https://www.ris.gov.tw/app/portal/229).
 
 
-The alternative is to study a certain number of hours in a government recognised school and present a certificate
+The alternative is to study a certain number of hours in a government recognised school and present a certificate (修業證明書)
  to validate your attendance. You need 100 hours for a high-level professional application, which
  can be reduced to 72 hours if you are aged 65 years or older.
 
