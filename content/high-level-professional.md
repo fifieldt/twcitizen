@@ -83,6 +83,10 @@ The alternative is to study a certain number of hours in a government recognised
  to validate your attendance. You need 100 hours for a high-level professional application, which
  can be reduced to 72 hours if you are aged 65 years or older.
 
+The Household Registration Agency provides a website where you [can check your naturalization test
+score](https://www.ris.gov.tw/app/portal/827) and any language class hours recorded by that agency
+(probably doesn't include hours at universities, only local government courses).
+
 ## Proof of Funds or Ability
 If you already have Permanent Residence (APRC) in Taiwan, you are exempt from proving your personal
  finances. For everyone else, you must gather documents such as tax records, pay slips and bank

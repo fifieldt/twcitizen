@@ -24,6 +24,8 @@ to renounce your original citizenship and provide certified and formal proof of 
 After your 1-5 years residence on TARC is completed
 you may apply for Household Registration, claim your ID card and full ‘citizen’ status.
 
+Once your application is submitted, you may be able to get [status updates online](https://www.ris.gov.tw/app/portal/484).
+
 # Residence Requirement
 In general, you must be resident in Taiwan for more than 183 days a year for at least 
  five continuous years, or three if you are married to a Taiwanese citizen.
@@ -59,6 +61,10 @@ The alternative is to study a certain number of hours in a government recognised
 * 200 hours for a standard application
 * 100 hours if you have a Taiwanese parent or were adopted by a Taiwanese citizen, were born in Taiwan, are the guardian of a Taiwanese national, or have spent more than 10 years in Taiwan
 * 72 hours if you married a Taiwanese national(including if you are divorced due to domestic violence or your spouse died and you maintain family ties), have Taiwanese children or are aged 65 years or older
+
+The Household Registration Agency provides a website where you [can check your naturalization test
+score](https://www.ris.gov.tw/app/portal/827) and any language class hours recorded by that agency
+(probably doesn't include hours at universities, only local government courses).
 
 
 ## Proof of Funds or Ability
