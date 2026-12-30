@@ -8,7 +8,8 @@ Application for citizenship is submitted at your local Household Registration Of
 You will first need to meet the residence requirement, prove your language ability,
 clean criminal record and proof of funds. With this you will be able to initiate
 the citizenship application process and if successful will be issued a 
-*Certificate of Naturalization*. 
+*Certificate of Naturalization* (歸化國籍許可證書). It can take 1-3 months from submission of your application
+ to having the certificate in hand.
 
 You are Taiwanese at
  this point, but do not yet have residency rights or 'citizen' status.
@@ -107,6 +108,20 @@ Large hospitals in city centers are likely to have a dedicated health check area
  is recommended.
 
 A specific form is required to be  filled out and covers up to five examinations depending on your passport country. The CDC website has [details of the required tests](https://www.cdc.gov.tw/En/Category/ListContent/C4w0xUaCBCKzdd6BxDGWcA?uaid=y9n9sbUrcg_Pj6lGlPVDCA).
+
+## Travel while on a TARC
+While you are on a TARC, you may apply for a Taiwanese passport.
+
+However, the NHOWR password has limited usefulness because it will not list a National ID Number.
+Many visa-free entry programs normally accessible to Taiwanese (eg EU, Australia, Japan, USA) do not
+accept Taiwanese passports without a National ID Number. You can often still visit these countries, but
+you will need to apply for a visa beforehand. Some countries do not recognise the NWOHR passport at all,
+and some have special processes.
+
+You can do a quick check on [Wikipedia's list](https://en.wikipedia.org/wiki/Visa_requirements_for_Taiwanese_citizens), but detailed verification for any country you want to visit is advised. Your airline may not
+be aware of the minor details, so preparation of evidence and extra time at check-in is recommended.
+
+Of course, if you do travel, be aware of how it affects the length of time you are required to stay on TARC.
 
 ## Notes on Renunciation
 For most people, the requirement to renounce their existing citizenship is a big challenge.
